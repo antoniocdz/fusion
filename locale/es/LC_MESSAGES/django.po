@@ -1,0 +1,124 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-04-01 18:37-0300\n"
+"PO-Revision-Date: 2026-04-01 19:03-0300\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.9\n"
+
+#: .\core\forms.py:8 .\core\forms.py:19 .\core\models.py:53
+msgid "Nome"
+msgstr "Nombre"
+
+#: .\core\forms.py:9 .\core\forms.py:20
+msgid "E-mail"
+msgstr "Correo electrónico"
+
+#: .\core\forms.py:10 .\core\forms.py:21
+msgid "Assunto"
+msgstr "Asunto"
+
+#: .\core\forms.py:11
+msgid "Mensagem"
+msgstr "Mensaje"
+
+#: .\core\forms.py:22
+msgid "Menssagem"
+msgstr "Mensaje"
+
+#: .\core\models.py:15
+msgid "Criação"
+msgstr "Creación"
+
+#: .\core\models.py:16
+msgid "Atualização"
+msgstr "Actualización"
+
+#: .\core\models.py:17
+msgid "Ativo?"
+msgstr "¿Activo?"
+
+#: .\core\models.py:24
+msgid "Engrenagem"
+msgstr "Engranaje"
+
+#: .\core\models.py:25
+msgid "Gráfico"
+msgstr "Gráfico"
+
+#: .\core\models.py:26
+msgid "Usuários"
+msgstr "Usuarios"
+
+#: .\core\models.py:27
+msgid "Design"
+msgstr "Diseño"
+
+#: .\core\models.py:28
+msgid "Mobile"
+msgstr "Móvil"
+
+#: .\core\models.py:29
+msgid "Foguete"
+msgstr "Cohete"
+
+#: .\core\models.py:31 .\core\models.py:36
+msgid "Serviço"
+msgstr "servicio"
+
+#: .\core\models.py:32
+msgid "Descrição"
+msgstr "Descripción"
+
+#: .\core\models.py:33
+msgid "Ícone"
+msgstr "Icono"
+
+#: .\core\models.py:37
+msgid "Serviços"
+msgstr "servicio"
+
+#: .\core\models.py:43 .\core\models.py:46 .\core\models.py:54
+msgid "Cargo"
+msgstr "Posición"
+
+#: .\core\models.py:47
+msgid "Cargos"
+msgstr "Posición"
+
+#: .\core\models.py:55
+msgid "Bio"
+msgstr "el era"
+
+#: .\core\models.py:56
+msgid "Imagem"
+msgstr "Imagen"
+
+#: .\core\models.py:62
+msgid "Funcionário"
+msgstr "Empleado"
+
+#: .\core\models.py:63
+msgid "Funcionários"
+msgstr "Empleados"
+
+#: .\core\views.py:31
+msgid "E-mail enviado com sucesso"
+msgstr "Correo electrónico enviado con éxito"
+
+#: .\core\views.py:35
+msgid "Erro ao enviar e-mail"
+msgstr "Error al enviar el correo electrónico"
